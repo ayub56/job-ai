@@ -1,0 +1,5 @@
+{
+  "name": "AI-Powered Job Board & Resume Builder",
+  "description": "An online platform for companies to post jobs and for students to apply with their resumes. Features an AI-powered resume analyzer to help recruiters screen candidates efficiently.",
+  "requestFramePermissions": []
+}
